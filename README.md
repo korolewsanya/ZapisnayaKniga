@@ -60,7 +60,7 @@
 
 | Создание записи | Выбор папки | Список записей | Редактирование |
 | :---: | :---: | :---: | :---: |
-| <img src="screenshots/Запись.png" width="200"> | <img src="screenshots/Папки.png" width="200"> | <img src="screenshots/Просмотр.png" width="200"> | <img src="screenshots/Редактирование.png" width="200"> |
+| ![Запись](screenshots/Запись.png) | ![Папки](screenshots/Папки.png) | ![Просмотр](screenshots/Просмотр.png) | ![Редактирование](screenshots/Редактирование.png) |
 
 </details>
 
